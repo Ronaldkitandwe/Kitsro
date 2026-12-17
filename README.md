@@ -8,4 +8,4 @@ Customers can describe how they want their website to look and explain the featu
 
 ## About the Developer
 
-**Kitsro was developed by RonaldKitandwe, a developer born in Uganda.** RonaldKitandwe built the project from a small mobile phone, turning a simple idea into a tool that helps businesses establish a presence on the internet.
+**Kitsro was developed by RonaldKitandwe, a born-of-Uganda developer and Senior Four student.** RonaldKitandwe built the project from a small mobile phone, turning a simple idea into a tool that helps businesses establish a presence on the internet.
